@@ -97,7 +97,7 @@ Users can register, log in, obtain JWT tokens, and access protected API endpoint
 - The `.env` file is excluded from Git using `.gitignore`.
 - Passwords are not included in API responses.
 
-## External API Integration (Epic 5)
+## External API Integration 
 
 This project integrates with the JSONPlaceholder public REST API to retrieve external user data.
 
