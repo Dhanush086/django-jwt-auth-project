@@ -6,6 +6,7 @@ from django.contrib.auth.models import User
 from rest_framework import status
 from rest_framework.permissions import IsAdminUser
 from .serializers import UserRegistrationSerializer
+from services.external_api import fetch_external_users
 
 
 @api_view(['GET'])
@@ -46,3 +47,16 @@ def admin_dashboard(request):
     return Response({
         'message': 'Welcome Admin! You have access to this endpoint.'
     })
+
+@api_view(['GET'])
+@permission_classes([IsAuthenticated])
+def external_users(request):
+    users = fetch_external_users()
+
+    if users is None:
+        return Response(
+            {'error': 'Unable to fetch external users'},
+            status=status.HTTP_503_SERVICE_UNAVAILABLE
+        )
+
+    return Response(users, status=status.HTTP_200_OK)

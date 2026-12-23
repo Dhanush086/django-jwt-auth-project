@@ -96,3 +96,38 @@ Users can register, log in, obtain JWT tokens, and access protected API endpoint
 - Sensitive configuration values are stored in environment variables.
 - The `.env` file is excluded from Git using `.gitignore`.
 - Passwords are not included in API responses.
+
+## External API Integration (Epic 5)
+
+This project integrates with the JSONPlaceholder public REST API to retrieve external user data.
+
+### External API Used
+- API: JSONPlaceholder
+- Method: GET
+- External Endpoint: https://jsonplaceholder.typicode.com/users
+
+### Django Integration Endpoint
+- Method: GET
+- Endpoint: /api/accounts/external-users/
+- Authentication: JWT Bearer Token required
+
+### Features
+- Fetches external user data using Python requests.
+- Uses a configurable API URL from environment variables.
+- Implements a 10-second request timeout.
+- Validates the external JSON response.
+- Handles HTTP errors and connection failures.
+- Returns safe error messages.
+
+### Example Responses
+
+Successful response:
+- Status: 200 OK
+- Returns a list of external users.
+
+Unauthorized response:
+- Status: 401 Unauthorized
+
+External API failure:
+- Status: 503 Service Unavailable
+- Message: Unable to fetch external users

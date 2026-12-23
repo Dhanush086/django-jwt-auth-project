@@ -1,4 +1,5 @@
 from django.urls import path
+from .views import external_users
 
 from rest_framework_simplejwt.views import (
     TokenObtainPairView,
@@ -11,5 +12,7 @@ urlpatterns = [
     path('profile/', profile, name='profile'),
     path('register/', register, name='register'),
     path('admin-dashboard/', admin_dashboard, name='admin_dashboard'),
+    path('external-users/', external_users, name='external_users'),     
+    
 
 ]
