@@ -2,9 +2,11 @@
 
 ## Project Description
 
-This project is a REST API built using Django REST Framework and PostgreSQL. It implements JWT-based authentication and role-based authorization.
+This project is a REST API built using Django REST Framework and PostgreSQL. It implements JWT-based authentication, role-based authorization, and external REST API integration.
 
-Users can register, log in, obtain JWT tokens, and access protected API endpoints. Admin users have access to restricted endpoints, while regular users have limited permissions.
+Users can register, log in, obtain and refresh JWT tokens, and access protected API endpoints. Admin users have access to restricted endpoints, while regular users have limited permissions.
+
+The project also integrates with the JSONPlaceholder public REST API to retrieve external user data using Python's `requests` library. It includes response validation, timeout handling, and error handling for external API failures.
 
 ## Technologies Used
 
