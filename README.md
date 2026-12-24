@@ -126,6 +126,21 @@ Successful response:
 - Returns a list of external users.
 
 Unauthorized response:
+
+## Postman Test Evidence
+
+The following screenshots demonstrate the external API integration and authentication/error handling tests.
+
+### 1. Successful API Request
+![Successful API Request](screenshots/01-successful-api.png.png)
+
+### 2. Unauthorized Request
+![Unauthorized Request](screenshots/02-successful-api.png.png)
+
+### 3. External API Failure
+![External API Failure - 503 Service Unavailable](screenshots/03-successful-api.png.png)
+
+All screenshots are available in the `screenshots/` folder.
 - Status: 401 Unauthorized
 
 External API failure:
