@@ -1,7 +1,10 @@
 import requests
+import os
 
-API_URL = "https://jsonplaceholder.typicode.com/users"
-
+API_URL = os.getenv(
+    "EXTERNAL_API_URL",
+    "https://jsonplaceholder.typicode.com/users"
+)
 
 def fetch_external_users():
     try:
