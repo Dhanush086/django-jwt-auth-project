@@ -2,11 +2,7 @@
 
 ## Project Description
 
-<<<<<<< HEAD
-This project is a REST API built using Django REST Framework and PostgreSQL. It implements JWT-based authentication, role-based authorization, and external REST API integration.
-=======
 This project is a REST API built using Django REST Framework and PostgreSQL. It implements JWT-based authentication, role-based authorization, API documentation, API versioning, pagination, filtering, searching, and ordering.
->>>>>>> ee43f78 (Add API documentation and versioning)
 
 Users can register, log in, obtain and refresh JWT tokens, and access protected API endpoints. Admin users have access to restricted endpoints, while regular users have limited permissions.
 
@@ -114,9 +110,7 @@ Use `ordering=-username` for reverse alphabetical order.
 
 Filters users by staff status.
 
-Other supported field:
-
-`is_superuser`
+Other supported field: `is_superuser`.
 
 Only admin users can access this endpoint.
 
@@ -125,7 +119,7 @@ Only admin users can access this endpoint.
 1. Clone the repository:
 
    ```bash
-   git clone <your-github-repository-url>
+   git clone https://github.com/dhanush086/django-jwt-auth-project.git
    ```
 
 2. Navigate to the project folder:
@@ -200,7 +194,7 @@ This project integrates with the JSONPlaceholder public REST API to retrieve ext
 
 - API: JSONPlaceholder
 - Method: GET
-- External Endpoint: https://jsonplaceholder.typicode.com/users
+- External Endpoint: `https://jsonplaceholder.typicode.com/users`
 
 ### Django Integration Endpoint
 
@@ -223,25 +217,9 @@ This project integrates with the JSONPlaceholder public REST API to retrieve ext
 - `401 Unauthorized`: Authentication credentials are missing or invalid.
 - `503 Service Unavailable`: External API is unavailable.
 
-
-- `200 OK`: Returns a list of external users.
-- `401 Unauthorized`: Authentication credentials are missing or invalid.
-- `503 Service Unavailable`: External API is unavailable.
-
 ## Postman Test Evidence
 
-The following screenshots demonstrate the external API integration and authentication/error handling tests.
-
-### 1. Successful API Request
-![Successful API Request](screenshots/01-successful-api.png.png)
-
-### 2. Unauthorized Request
-![Unauthorized Request](screenshots/02-successful-api.png.png)
-
-### 3. External API Failure
-![External API Failure - 503 Service Unavailable](screenshots/03-successful-api.png.png)
-
-All screenshots are available in the `screenshots/` folder.
+Screenshots demonstrating API testing, authentication, versioning, pagination, searching, ordering, filtering, and schema validation are available in the `screenshots/` folder.
 
 ## Schema Validation
 
@@ -252,11 +230,3 @@ python manage.py spectacular --validate --file schema.yml
 ```
 
 The generated schema is available in `schema.yml`.
-
-
-anage.py spectacular --validate --file schema.yml
-```
-
-The generated schema is available in `schema.yml`.
->>>>>>> ee43f78 (Add API documentation and versioning)
-
