@@ -230,3 +230,14 @@ python manage.py spectacular --validate --file schema.yml
 ```
 
 The generated schema is available in `schema.yml`.
+
+## Screenshots and API Test Evidence
+
+### Swagger UI
+![Swagger UI](screenshots/swagger-ui.png)
+
+### API Versioning
+![V2 Profile](screenshots/v2-profile.png)
+
+### Filtering
+![Filtering](screenshots/filtering.png)
